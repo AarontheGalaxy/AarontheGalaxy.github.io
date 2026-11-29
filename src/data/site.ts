@@ -15,7 +15,7 @@ export const site = {
   contact: "If you have a working student or internship role in mind, I'd be glad to hear from you.",
   email: 'taskineren24@gmail.com',
   github: 'https://github.com/AarontheGalaxy',
-  linkedin: 'https://linkedin.com/in/eren-ta%C5%9Fk%C4%B1n-7b6229350',
+  linkedin: 'https://linkedin.com/in/eren-taskin-7b6229350',
   cv: '/cv.pdf',
   photo,
 };
