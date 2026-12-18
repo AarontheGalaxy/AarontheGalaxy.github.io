@@ -9,7 +9,7 @@ export const site = {
     "I'm a Software Engineering student at the University of Europe for Applied Sciences in Potsdam, Germany.",
     'I build LLM powered web platforms, data pipelines and systems tools in Rust.',
     'Every project comes with automated tests and a CI pipeline that runs them.',
-    "Right now I'm looking for a working student (Werkstudent) or internship role in software or data engineering.",
+    "Right now I'm looking for a working student (Werkstudent) or internship role in software engineering.",
   ],
   availability: 'Available now, up to 20 hours a week during term and full time in semester breaks.',
   contact: "If you have a working student or internship role in mind, I'd be glad to hear from you.",
